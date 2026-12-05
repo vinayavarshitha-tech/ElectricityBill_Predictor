@@ -28,7 +28,7 @@ A beginner-friendly, single-page ML + Flask website that estimates an electricit
    python app.py
    ```
 
-6. Open `http://127.0.0.1:5000` in Chrome.
+6. Live Demo on (https://electricitybill-predictor-1.onrender.com/)
 
 To check the model's demo evaluation separately, run `python train_model.py`.
 
